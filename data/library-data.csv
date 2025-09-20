@@ -1,0 +1,6 @@
+studentName,studentEmail,bookTitle,borrowDate,dueDate
+"John Doe","john.doe@example.com","Introduction to Algorithms","2025-09-15","2025-09-29"
+"Jane Smith","jane.smith@example.com","Clean Code","2025-09-10","2025-09-24"
+"Bob Johnson","bob.johnson@example.com","JavaScript: The Good Parts","2025-09-18","2025-10-02"
+"Alice Brown","alice.brown@example.com","Design Patterns","2025-09-20","2025-10-04"
+"Charlie Wilson","charlie.wilson@example.com","The Pragmatic Programmer","2025-09-22","2025-10-06"

@@ -1,0 +1,30 @@
+[
+  {
+    "studentName": "Priyan Raj",
+    "studentEmail": "priyanraj370@gmail.com",
+    "bookTitle": "Introduction to Data Mining",
+    "borrowDate": "2025-09-10",
+    "dueDate": "2025-09-22"
+  },
+  {
+    "studentName": "Priyan Raj",
+    "studentEmail": "priyanraj370@gmail.com",
+    "bookTitle": "Blockchain Basics",
+    "borrowDate": "2025-09-05",
+    "dueDate": "2025-09-19"
+  },
+  {
+    "studentName": "Mohammed Rayan",
+    "studentEmail": "mohammedrayan9064@gmail.com",
+    "bookTitle": "Software Engineering: A Practitioner's Approach",
+    "borrowDate": "2025-09-08",
+    "dueDate": "2025-09-24"
+  },
+  {
+    "studentName": "Mohammed Rayan",
+    "studentEmail": "mohammedrayan9064@gmail.com",
+    "bookTitle": "Artificial Intelligence: A Modern Approach",
+    "borrowDate": "2025-08-25",
+    "dueDate": "2025-09-15"
+  }
+]

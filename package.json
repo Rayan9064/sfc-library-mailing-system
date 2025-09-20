@@ -1,0 +1,34 @@
+{
+  "name": "library-notification-backend",
+  "version": "1.0.0",
+  "description": "Scalable Node.js backend for Library Mailing Notification System",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "nodemon app.js",
+    "test": "jest",
+    "seed": "node scripts/seed.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "csv-parser": "^3.0.0",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "node-cron": "^3.0.3",
+    "nodemailer": "^6.9.7"
+  },
+  "devDependencies": {
+    "jest": "^30.1.3",
+    "nodemon": "^3.0.2",
+    "supertest": "^7.1.4"
+  },
+  "keywords": [
+    "library",
+    "notification",
+    "email",
+    "nodejs",
+    "express"
+  ],
+  "author": "",
+  "license": "ISC"
+}
